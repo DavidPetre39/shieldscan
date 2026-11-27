@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# Next.js build output
+.next
+out
+dist
+*.tsbuildinfo
+
+# logs
+npm-debug.log*
+
+# environment variables
+.env*
+
+# OS files
+.DS_Store
+__MACOSX
+Thumbs.db
